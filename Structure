@@ -1,0 +1,7 @@
+skin-lesion-classification-ml/
+│
+├── model2.ipynb
+├── README.md
+├── requirements.txt
+├── dataset/ (optional)
+└── images/ (screenshots)
