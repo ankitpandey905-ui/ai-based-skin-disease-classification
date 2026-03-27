@@ -1,4 +1,4 @@
-# ai-based-skin-disease-classification
+# AI-based-skin-disease-classification
 Machine learning-based skin lesion classification system for early detection of benign and malignant tumors using image processing techniques.
 # 🧠 Skin Lesion Classification using Deep Learning (ResNet50)
 
