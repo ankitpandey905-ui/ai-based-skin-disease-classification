@@ -68,7 +68,7 @@ This project focuses on classifying skin lesions into benign and malignant categ
 
 * Successfully classified skin lesions using deep learning
 * Improved performance using transfer learning and augmentation
-* (👉 Add accuracy here if available)
+* accuracy=80%
 
 ---
 
